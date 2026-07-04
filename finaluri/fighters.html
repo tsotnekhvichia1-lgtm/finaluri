@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UFC Fighters & Statistics - Fighters</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">UFC<span>STATS</span></div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fighters.html" class="active">Fighters</a></li>
+                <li><a href="stats.html">Statistics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========== გვერდის სათაური ========== -->
+        <section class="page-header">
+            <h1>UFC <span>FIGHTERS</span></h1>
+            <p>გაეცანით მსოფლიოს საუკეთესო MMA მებრძოლებს</p>
+        </section>
+
+        <div class="fighters-container">
+
+            <!-- ========== საძიებო ველი ========== -->
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="მოძებნე მებრძოლი სახელით...">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <!-- ========== FIGHTER CARDS (CSS Grid) ========== -->
+            <div class="fighters-grid" id="fightersGrid">
+
+                <!-- Card 1 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Conor+McGregor" alt="Conor McGregor">
+                    <div class="fighter-info">
+                        <h3>Conor McGregor</h3>
+                        <span class="weight-class">Lightweight</span>
+                        <p class="country">🇮🇪 Ireland</p>
+                        <p class="description">ყოფილი ორმაგი ჩემპიონი, ცნობილია თავისი ქარიზმითა და ძლიერი დარტყმებით.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Khabib+Nurmagomedov" alt="Khabib Nurmagomedov">
+                    <div class="fighter-info">
+                        <h3>Khabib Nurmagomedov</h3>
+                        <span class="weight-class">Lightweight</span>
+                        <p class="country">🇷🇺 Russia</p>
+                        <p class="description">დაუმარცხებელი ლეგენდა, ცნობილია თავისი დომინანტური გრეპლინგით.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Jon+Jones" alt="Jon Jones">
+                    <div class="fighter-info">
+                        <h3>Jon Jones</h3>
+                        <span class="weight-class">Heavyweight</span>
+                        <p class="country">🇺🇸 USA</p>
+                        <p class="description">ერთ-ერთი საუკეთესო მებრძოლი ისტორიაში, რამდენჯერმე ჩემპიონი.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Islam+Makhachev" alt="Islam Makhachev">
+                    <div class="fighter-info">
+                        <h3>Islam Makhachev</h3>
+                        <span class="weight-class">Lightweight</span>
+                        <p class="country">🇷🇺 Russia</p>
+                        <p class="description">მიმდინარე ჩემპიონი, ცნობილია ტექნიკური გრეპლინგითა და გამძლეობით.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Alex+Pereira" alt="Alex Pereira">
+                    <div class="fighter-info">
+                        <h3>Alex Pereira</h3>
+                        <span class="weight-class">Light Heavyweight</span>
+                        <p class="country">🇧🇷 Brazil</p>
+                        <p class="description">ყოფილი კიკბოქსინგის ჩემპიონი ულტიმატური ნოკაუტის ძალით.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Sean+O%27Malley" alt="Sean O'Malley">
+                    <div class="fighter-info">
+                        <h3>Sean O'Malley</h3>
+                        <span class="weight-class">Bantamweight</span>
+                        <p class="country">🇺🇸 USA</p>
+                        <p class="description">სწრაფი და ტექნიკური მებრძოლი, ცნობილია საოცარი დარტყმების სიზუსტით.</p>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Israel+Adesanya" alt="Israel Adesanya">
+                    <div class="fighter-info">
+                        <h3>Israel Adesanya</h3>
+                        <span class="weight-class">Middleweight</span>
+                        <p class="country">🇳🇬 Nigeria</p>
+                        <p class="description">ყოფილი ჩემპიონი, ცნობილია დახვეწილი სტრაიკინგისა და თავდაცვის სტილით.</p>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="fighter-card">
+                    <img src="https://via.placeholder.com/400x500/1a1a1a/d20a0a?text=Charles+Oliveira" alt="Charles Oliveira">
+                    <div class="fighter-info">
+                        <h3>Charles Oliveira</h3>
+                        <span class="weight-class">Lightweight</span>
+                        <p class="country">🇧🇷 Brazil</p>
+                        <p class="description">ყოფილი ჩემპიონი, UFC-ის ისტორიაში ყველაზე მეტი submission გამარჯვებით.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- შეტყობინება, თუ საძიებო შედეგი ვერ მოიძებნა -->
+            <p id="noResults" style="text-align:center; color:#b3b3b3; margin-top:30px; display:none;">
+                მებრძოლი ამ სახელით ვერ მოიძებნა.
+            </p>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>&copy; 2026 <span class="footer-red">UFC STATS</span> | სტუდენტური პროექტი Front-End Development კურსისთვის</p>
+    </footer>
+
+    <button id="scrollTopBtn" title="დაბრუნება თავში">&#8679;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

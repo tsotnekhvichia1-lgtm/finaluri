@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UFC Fighters & Statistics - Statistics</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ========== NAVIGATION BAR ========== -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">UFC<span>STATS</span></div>
+
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="fighters.html">Fighters</a></li>
+                <li><a href="stats.html" class="active">Statistics</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ========== გვერდის სათაური ========== -->
+        <section class="page-header">
+            <h1>UFC <span>STATISTICS</span></h1>
+            <p>მებრძოლების დეტალური სტატისტიკური მონაცემები</p>
+        </section>
+
+        <div class="stats-container">
+
+            <!-- ========== კონტროლის ღილაკები ========== -->
+            <div class="stats-controls">
+                <button class="btn" id="sortWinsBtn">Sort by Wins</button>
+                <button class="btn" id="infoBtn">Show Info Alert</button>
+            </div>
+
+            <!-- ========== სტატისტიკის ცხრილი ========== -->
+            <div class="stats-table-wrapper">
+                <table id="statsTable">
+                    <thead>
+                        <tr>
+                            <th>Fighter</th>
+                            <th>Wins</th>
+                            <th>Losses</th>
+                            <th>Knockouts</th>
+                            <th>Submission Wins</th>
+                            <th>Championships</th>
+                        </tr>
+                    </thead>
+                    <tbody id="statsTableBody">
+                        <!-- ეს მწკრივები ივსება script.js ფაილიდან JavaScript-ის საშუალებით -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer>
+        <p>&copy; 2026 <span class="footer-red">UFC STATS</span> | სტუდენტური პროექტი Front-End Development კურსისთვის</p>
+    </footer>
+
+    <button id="scrollTopBtn" title="დაბრუნება თავში">&#8679;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
